@@ -1,0 +1,48 @@
+
+<div class="signup-container">
+  <div class="signup-card">
+
+    <h1>SprintBoard</h1>
+    <p class="subtitle">Create your account</p>
+
+    <form (ngSubmit)="onSignup()">
+
+      <label>Full Name</label>
+      <input
+        type="text"
+        name="fullName"
+        [(ngModel)]="fullName"
+        placeholder="Enter your full name"
+        required
+      />
+
+      <label>Email Address</label>
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        placeholder="Enter your email"
+        required
+      />
+
+      <label>Password</label>
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        placeholder="Minimum 8 characters"
+        minlength="8"
+        required
+      />
+
+      <button type="submit">Sign Up</button>
+
+    </form>
+
+    <p class="login-text">
+      Already have an account? <a href="/login">Login</a>
+    </p>
+
+  </div>
+</div>
+
